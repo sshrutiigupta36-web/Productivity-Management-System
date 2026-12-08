@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Python assignment",
+    "description": "Practice loops, lists, and dictionaries",
+    "category": "Academic",
+    "priority": "High",
+    "due_date": "2026-12-05",
+    "status": "Completed",
+    "completed_date": "2026-12-03"
+  },
+  {
+    "id": 2,
+    "title": "Prepare for Maths test",
+    "description": "Revise probability and matrices",
+    "category": "Academic",
+    "priority": "High",
+    "due_date": "2026-12-06",
+    "status": "Pending",
+    "completed_date": ""
+  },
+  {
+    "id": 3,
+    "title": "Complete ML project",
+    "description": "Clean dataset and run baseline model",
+    "category": "Project",
+    "priority": "Medium",
+    "due_date": "2026-12-08",
+    "status": "In Progress",
+    "completed_date": ""
+  },
+  {
+    "id": 4,
+    "title": "Read a book",
+    "description": "Read two chapters in the evening",
+    "category": "Personal",
+    "priority": "Low",
+    "due_date": "2026-12-10",
+    "status": "Pending",
+    "completed_date": ""
+  },
+  {
+    "id": 5,
+    "title": "Revise SQL",
+    "description": "Practice joins and group by queries",
+    "category": "Academic",
+    "priority": "Medium",
+    "due_date": "2026-12-07",
+    "status": "Completed",
+    "completed_date": "2026-12-04"
+  }
+]
